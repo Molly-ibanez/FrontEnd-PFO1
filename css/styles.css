@@ -5,26 +5,42 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    /* Evita el scroll horizontal molesto */
+    position: relative;
+}
+
 body {
     font-family: 'Roboto', sans-serif;
     line-height: 1.6;
+    width: 100%;
     color: #333;
     background-color: #f4f4f9;
 }
 
 /* Navegación */
 /* --- Header y Logo --- */
-.main-header {
-    background-color: #2c3e50; /* Color oscuro profesional */
+.main-header,
+.navbar {
+    background-color: #2c3e50;
+    /* Color oscuro profesional */
     color: white;
     padding: 1.5rem 5%;
-    border-bottom: 2px solid #3498db; /* Línea decorativa */
+    max-width: 100vw;
+    /* No permite que sea más ancho que la ventana */
+    display: block;
+    /* Asegura que se comporte como bloque */
+    border-bottom: 2px solid #3498db;
+    /* Línea decorativa */
 }
 
 .header-container {
     display: flex;
     align-items: center;
-    gap: 1.5rem; /* Espacio entre logo y H1 */
+    gap: 1.5rem;
+    /* Espacio entre logo y H1 */
 }
 
 .main-header h1 {
@@ -35,19 +51,31 @@ body {
 
 /* --- Barra de Navegación (Separada) --- */
 .navbar {
-    background-color: #34495e; /* Un tono ligeramente distinto para diferenciar */
+    background-color: #34495e;
+    /* Un tono ligeramente distinto para diferenciar */
     padding: 0.8rem 5%;
     display: flex;
-    justify-content: center; /* Centra los enlaces */
+    justify-content: center;
+    /* Centra los enlaces */
     position: sticky;
     top: 0;
     z-index: 1000;
 }
 
+.navbar ul {
+    display: flex;
+    flex-wrap: wrap;
+    /* Permite que los links bajen si no caben */
+    justify-content: center;
+    padding: 10px;
+}
+
+
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 2.5rem; /* Espaciado entre enlaces */
+    gap: 2.5rem;
+    /* Espaciado entre enlaces */
 }
 
 .nav-links a {
@@ -61,13 +89,16 @@ body {
 
 .nav-links a:hover {
     color: #3498db;
-    letter-spacing: 1px; /* Efecto sutil al pasar el mouse */
+    letter-spacing: 1px;
+    /* Efecto sutil al pasar el mouse */
 }
 
 
 /* Layout General */
 .section-container {
-    padding: 4rem 10%;
+    width: 100%;
+    padding: 60px 20px;
+    /* Solo 20px a los lados en móvil */
 }
 
 .section-title {
@@ -80,10 +111,12 @@ body {
 
 
 /* Sobre Mí - Flexbox */
-.sobre-mi-content{
+.sobre-mi-content {
     display: flex;
-    align-items: center;/* Alinea verticalmente el texto con la foto */
-     justify-content: space-between; /* Separa los elementos a los extremos */
+    align-items: center;
+    /* Alinea verticalmente el texto con la foto */
+    justify-content: space-between;
+    /* Separa los elementos a los extremos */
     gap: 4rem;
     margin-top: 2rem;
 }
@@ -95,14 +128,18 @@ body {
 }
 
 .sobre-mi-img-container {
-    flex: 1; /* La imagen ocupa menos espacio (1 parte) */
+    flex: 1;
+    /* La imagen ocupa menos espacio (1 parte) */
     display: flex;
-    justify-content: flex-end; /* Empuja la imagen hacia la derecha */
+    justify-content: flex-end;
+    /* Empuja la imagen hacia la derecha */
 }
 
 .sobre-mi-text {
-    flex: 2; /*más espacio al texto (2 partes) */
-    text-align: left; /* Asegura que el párrafo esté a la izquierda */
+    flex: 2;
+    /*más espacio al texto (2 partes) */
+    text-align: left;
+    /* Asegura que el párrafo esté a la izquierda */
 }
 
 /* Tarjetas - Grid */
@@ -116,19 +153,21 @@ body {
     background: white;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
 }
 
 .card img {
     width: 100%;
-    height: 350px; /* Altura fija para que todas las tarjetas midan lo mismo */
-    object-fit: cover; /* Recorta la imagen para que llene el espacio sin estirarse */
+    height: 350px;
+    /* Altura fija para que todas las tarjetas midan lo mismo */
+    object-fit: cover;
+    /* Recorta la imagen para que llene el espacio sin estirarse */
     display: block;
 }
 
@@ -138,11 +177,22 @@ body {
 
 /* Tabla de Habilidades */
 .table-container {
-    border-radius: 15px; /* Mismo radio que la foto de perfil */
-    overflow: hidden;    /* Importante: recorta las esquinas de la tabla */
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-radius: 12px;
+    /* Mismo radio que la foto de perfil */
+    overflow-x: auto;    /* Permite deslizar la tabla con el dedo si es muy ancha */
+    /* Importante: recorta las esquinas de la tabla */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    margin-top: 20px;
     max-width: 900px;
-    margin: 0 auto;     /* Centra la tabla en la sección */
+    margin: 0 auto;
+    /* Centra la tabla en la sección */
+}
+
+table {
+    width: 100%;
+    min-width: 450px; /* Mantiene un ancho mínimo para que el texto sea legible */
+    border-collapse: collapse;
 }
 
 .skills-table {
@@ -151,11 +201,12 @@ body {
     background: white;
 }
 
-.skills-table th, 
+.skills-table th,
 .skills-table td {
     padding: 1.2rem;
     text-align: left;
-    border-bottom: 1px solid #eee; /* Líneas divisorias suaves */
+    border-bottom: 1px solid #eee;
+    /* Líneas divisorias suaves */
 }
 
 .skills-table th {
@@ -235,11 +286,12 @@ body {
 
 /* Footer */
 footer {
-  background-color: #2c3e50;
+    background-color: #2c3e50;
     color: #ecf0f1;
     padding: 3rem 5%;
     text-align: center;
-    border-top: 4px solid #3498db; /* Línea superior decorativa */
+    border-top: 4px solid #3498db;
+    /* Línea superior decorativa */
 }
 
 .footer-content {
@@ -258,10 +310,12 @@ footer {
 
 .social-link {
     text-decoration: none;
-    color: #3498db; /* Usamos el azul de identidad del sitio */
+    color: #3498db;
+    /* Usamos el azul de identidad del sitio */
     padding: 0.7rem 1.8rem;
     border: 2px solid #3498db;
-    border-radius: 5px; /* Bordes levemente redondeados para que no sea circular */
+    border-radius: 5px;
+    /* Bordes levemente redondeados para que no sea circular */
     font-weight: 700;
     font-size: 0.85rem;
     text-transform: uppercase;
@@ -275,7 +329,8 @@ footer {
     background-color: #3498db;
     color: white;
     box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
-    transform: translateY(-3px); /* Pequeño salto hacia arriba */
+    transform: translateY(-3px);
+    /* Pequeño salto hacia arriba */
 }
 
 .footer-note {
@@ -290,7 +345,7 @@ footer {
         flex-direction: column;
         text-align: center;
     }
-    
+
     .nav-links {
         gap: 1rem;
         font-size: 0.9rem;
@@ -298,12 +353,13 @@ footer {
 
 
     .section-container {
-        padding: 2rem 5%;
+        padding: 80px 10%;
     }
-    
-    
+
+
     .sobre-mi-content {
-        flex-direction: column-reverse; /* En móvil, la foto arriba y el texto abajo */
+        flex-direction: column-reverse;
+        /* En móvil, la foto arriba y el texto abajo */
         text-align: center;
         gap: 2rem;
     }
@@ -313,9 +369,10 @@ footer {
     }
 
     .sobre-mi-img-container {
-        justify-content: center; /* Centra la imagen en móviles */
+        justify-content: center;
+        /* Centra la imagen en móviles */
     }
-    }
+}
 
 @media (max-width: 480px) {
     .social-links {
@@ -323,11 +380,9 @@ footer {
         gap: 1rem;
         width: 100%;
     }
-    
+
     .social-btn {
         width: 80%;
         margin: 0 auto;
     }
 }
-
-
