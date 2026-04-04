@@ -14,7 +14,7 @@ https://github.com/Molly-ibanez/FrontEnd-PFO1.git
 ### • Estructura del Proyecto:
 - [x] Archivo "index.html" ubicado en la raíz.
 - [x] Carpeta "css" que contenga el archivo "styles.css".
-
+- [x](Opcional) Carpeta "img" para recursos gráficos. 
 - [x] Archivo "README.md" creado, que incluya una breve descripción del PFO y este checklist.
 
 ### • Repositorio y Publicación:
