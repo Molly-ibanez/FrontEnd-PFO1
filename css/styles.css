@@ -1,0 +1,333 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f9;
+}
+
+/* Navegación */
+/* --- Header y Logo --- */
+.main-header {
+    background-color: #2c3e50; /* Color oscuro profesional */
+    color: white;
+    padding: 1.5rem 5%;
+    border-bottom: 2px solid #3498db; /* Línea decorativa */
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* Espacio entre logo y H1 */
+}
+
+.main-header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* --- Barra de Navegación (Separada) --- */
+.navbar {
+    background-color: #34495e; /* Un tono ligeramente distinto para diferenciar */
+    padding: 0.8rem 5%;
+    display: flex;
+    justify-content: center; /* Centra los enlaces */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem; /* Espaciado entre enlaces */
+}
+
+.nav-links a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+    letter-spacing: 1px; /* Efecto sutil al pasar el mouse */
+}
+
+
+/* Layout General */
+.section-container {
+    padding: 4rem 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2rem;
+    color: #2c3e50;
+}
+
+
+
+/* Sobre Mí - Flexbox */
+.sobre-mi-content{
+    display: flex;
+    align-items: center;/* Alinea verticalmente el texto con la foto */
+     justify-content: space-between; /* Separa los elementos a los extremos */
+    gap: 4rem;
+    margin-top: 2rem;
+}
+
+.profile-img {
+    border-radius: 50%;
+    border: 5px solid #3498db;
+    max-width: 100%;
+}
+
+.sobre-mi-img-container {
+    flex: 1; /* La imagen ocupa menos espacio (1 parte) */
+    display: flex;
+    justify-content: flex-end; /* Empuja la imagen hacia la derecha */
+}
+
+.sobre-mi-text {
+    flex: 2; /*más espacio al texto (2 partes) */
+    text-align: left; /* Asegura que el párrafo esté a la izquierda */
+}
+
+/* Tarjetas - Grid */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 350px; /* Altura fija para que todas las tarjetas midan lo mismo */
+    object-fit: cover; /* Recorta la imagen para que llene el espacio sin estirarse */
+    display: block;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* Tabla de Habilidades */
+.table-container {
+    border-radius: 15px; /* Mismo radio que la foto de perfil */
+    overflow: hidden;    /* Importante: recorta las esquinas de la tabla */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    max-width: 900px;
+    margin: 0 auto;     /* Centra la tabla en la sección */
+}
+
+.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.skills-table th, 
+.skills-table td {
+    padding: 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid #eee; /* Líneas divisorias suaves */
+}
+
+.skills-table th {
+    background-color: #3498db;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* Efecto cebra para mejor lectura */
+.skills-table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* Efecto hover en las filas (interactividad) */
+.skills-table tbody tr:hover {
+    background-color: #eef7fd;
+    transition: background-color 0.3s ease;
+}
+
+/* Quitar el borde inferior de la última fila para que no choque con el redondeado */
+.skills-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* Películas - Flexbox */
+#peliculas .card img {
+    height: 450px;
+
+}
+
+/* Formulario de Contacto */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 1rem;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #219150;
+}
+
+/* Footer */
+footer {
+  background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 3rem 5%;
+    text-align: center;
+    border-top: 4px solid #3498db; /* Línea superior decorativa */
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+    margin: 1rem 0;
+    justify-content: center;
+}
+
+.social-link {
+    text-decoration: none;
+    color: #3498db; /* Usamos el azul de identidad del sitio */
+    padding: 0.7rem 1.8rem;
+    border: 2px solid #3498db;
+    border-radius: 5px; /* Bordes levemente redondeados para que no sea circular */
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.4s ease;
+    background-color: transparent;
+}
+
+/* Efecto elegante al pasar el mouse */
+.social-link:hover {
+    background-color: #3498db;
+    color: white;
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+    transform: translateY(-3px); /* Pequeño salto hacia arriba */
+}
+
+.footer-note {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    font-style: italic;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav-links {
+        gap: 1rem;
+        font-size: 0.9rem;
+    }
+
+
+    .section-container {
+        padding: 2rem 5%;
+    }
+    
+    
+    .sobre-mi-content {
+        flex-direction: column-reverse; /* En móvil, la foto arriba y el texto abajo */
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .sobre-mi-text {
+        text-align: center;
+    }
+
+    .sobre-mi-img-container {
+        justify-content: center; /* Centra la imagen en móviles */
+    }
+    }
+
+@media (max-width: 480px) {
+    .social-links {
+        flex-direction: column;
+        gap: 1rem;
+        width: 100%;
+    }
+    
+    .social-btn {
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+
+

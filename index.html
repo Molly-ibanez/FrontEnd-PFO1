@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Metaetiqueta para la correcta visualizacion en distintos equipos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Personal</title>
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Fuente de Google Fonts -->
+    <!-- Buscar otra fuente y cambiar por enlaces que funcionen -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!--Seccion de Encabezado (Header): cabecera de la página. -->
+    <header class="main-header">
+        <!-- Encabezado principal del portfolio.
+         A futuro se podría agregar un logo personal. -->
+        <h1>Mi Portafolio Personal </h1>
+        </div>
+    </header>
+
+    <!--Seccion de Navegación (Nav): Aquí se encuentran los enlaces para navegar en las distintas partes de la página web. -->
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#tarjetas">Proyectos</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#peliculas">peliculas</a></li>
+        </ul>
+    </nav>
+
+    <!--Sección Principal (Main): Estructura principal. En esta sección se completa con la información principal de la página web.-->
+    <main>
+        <h2 class="section-title">Sobre mí</h2>
+
+        <!-- Sub-sección Presentación Personal: Donde se completa la información personal del portafolio.
+         A futuro podría incluirse una breve biografía ampliada. -->
+        <div class="sobre-mi-text">
+            <h2>Hola, soy Melissa Galeano Ibañez </h2>
+            <p>Soy un apasionado por la tecnología y el diseño web. Actualmente me encuentro perfeccionando mis
+                habilidades en el desarrollo frontend para crear experiencias digitales únicas y funcionales.
+            </p>
+        </div>
+        <div class="sobre-mi-img-container">
+            <img src="https://placehold.co/200x200" alt="Foto de perfil" class="profile-img">
+        </div>
+        </div>
+        </section>
+
+        <!-- Sub-sección para destacar proyectos.
+         En una versión futura se podrían enlazar cada enlace a sus respectivas páginas individuales. -->
+        <section id="tarjetas" class="section-container">
+            <h2 class="section-title">Mis Proyectos</h2>
+            <div class="cards-grid">
+                <article class="card">
+                    <img src="https://placehold.co/400x250" alt="Vista previa Proyecto 1">
+                    <div class="card-body">
+                        <h3>E-commerce Web</h3>
+                        <p>Una tienda en línea minimalista desarrollada con estándares modernos de UX.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://placehold.co/400x250" alt="Vista previa Proyecto 2">
+                    <div class="card-body">
+                        <h3>Dashboard Analytics</h3>
+                        <p>Visualización de datos complejos mediante interfaces intuitivas y limpias.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sub-sección para destacar las habilidades. -->
+        <section id="habilidades" class="section-container ">
+            <h2 class="section-title">Tecnologías y Habilidades</h2>
+            <div class="table-container">
+                <table class="skills-table">
+                    <thead>
+                        <tr>
+                            <th>Tecnología</th>
+                            <th>Nivel de Dominio</th>
+                            <th>Interés</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HTML5 & CSS3</td>
+                            <td>Avanzado</td>
+                            <td>Maquetación Semántica</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td>Intermedio</td>
+                            <td>Interactividad</td>
+                        </tr>
+                        <tr>
+                            <td>React.js</td>
+                            <td>Aprendiendo</td>
+                            <td>Componentes Dinámicos</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sub-sección para comunicar sus intereses personales. -->
+        <section id="peliculas" class="section-container">
+            <h2 class="section-title">Cine Favorito</h2>
+            <div class="cards-grid">
+                <article class="card">
+                    <img src="https://placehold.co/400x600" alt="Poster Inception">
+                    <div class="card-body">
+                        <h3>Inception</h3>
+                        <p>Un thriller de ciencia ficción que explora el mundo de los sueños y la realidad.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://placehold.co/400x600" alt="Poster Interstellar">
+                    <div class="card-body">
+                        <h3>Interstellar</h3>
+                        <p>Un viaje épico a través del espacio y el tiempo para salvar a la humanidad.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://placehold.co/400x600" alt="Poster The Matrix">
+                    <div class="card-body">
+                        <h3>The Matrix</h3>
+                        <p>La lucha por la libertad en una realidad simulada controlada por máquinas.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sub-sección de contacto con formulario básico.
+         A futuro se podría conectar con un backend o validación avanzada en JavaScript. -->
+
+        <h2 class="section-title">Contacto</h2>
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+            </div>
+            <div class="form-group">
+                <label for="apellido">Apellido</label>
+                <input type="text" id="apellido" name="apellido" required placeholder="Tu apellido">
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="correo@ejemplo.com">
+            </div>
+            <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+54 11 ...">
+            </div>
+            <button type="submit" class="btn-submit">Enviar Mensaje</button>
+        </form>
+        </section>
+    </main>
+
+    <!-- Sección de Pie de Página (Footer): Se encuentra al final de la página web. En esta sección se coloca información adicional y enlaces estructurales como copyright y datos de contacto.-->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Mi Portafolio Personal. Todos los derechos reservados.</p>
+
+            <div class="social-links">
+                <a href="https://github.com/tu-usuario" target="_blank" class="social-link">
+                    GitHub
+                </a>
+                <a href="https://linkedin.com/in/tu-perfil" target="_blank" class="social-link">
+                    LinkedIn
+                </a>
+            </div>
+            <p class="footer-note">Hecho con pasión por el código.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
